@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Zd2_V2</string>
+    <string name="email">E-mail</string>
+    <string name="mail">you@example.com</string>
+    <string name="password">Пароль</string>
+    <string name="pass">Ваш пароль</string>
+    <string name="button">Войти</string>
+    <string name="chat">Обсуждения</string>
+    <string name="love">Избранное</string>
+    <string name="newMovie">Новое</string>
+    <string name="chat_prefix">Чат</string>
+</resources>
